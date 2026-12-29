@@ -105,7 +105,7 @@ int main(int argc, char **argv)
 
 	printf("ymfmidi v" VERSION " - " __DATE__ "\n");
 
-	char opt;
+	int opt;
 	while ((opt = getopt_long(argc, argv, ":hq1s:o:c:n:mb:g:r:f:", options, nullptr)) != -1)
 	{
 		switch (opt)
